@@ -1,54 +1,50 @@
-<h1 align="center">Hi, I'm Stephen Baraik</h1>
-<p align="center">
-  AI and Full-Stack Developer focused on ML systems, fintech analytics, and real-world products.
-</p>
+<h1 align="center">Stephen Baraik</h1>
+<p align="center">AI and Full-Stack Developer building production-ready fintech, ML, and marketplace products.</p>
 
 <p align="center">
-  <a href="https://github.com/stephenbaraik">GitHub</a> •
-  <a href="https://paisapro.netlify.app">PaisaPro Live</a> •
-  <a href="https://vivah-verse.vercel.app">Vivah Verse Live</a>
+  <a href="https://paisapro.netlify.app"><img src="https://img.shields.io/badge/PaisaPro-Live-0ea5e9?style=for-the-badge" alt="PaisaPro" /></a>
+  <a href="https://vivah-verse.vercel.app"><img src="https://img.shields.io/badge/Vivah%20Verse-Live-f97316?style=for-the-badge" alt="Vivah Verse" /></a>
+  <a href="https://zoc-chatbot.vercel.app"><img src="https://img.shields.io/badge/Zoc%20Chatbot-Live-10b981?style=for-the-badge" alt="Zoc Chatbot" /></a>
 </p>
 
----
+## Focus
+- Building AI-first products with `Python`, `FastAPI`, `LLMs`, `React`, and `TypeScript`
+- Designing end-to-end systems from model experimentation to production deployment
+- Open to internships and software engineering roles
 
-### What I Build
-- AI-powered products with Python, FastAPI, and LLMs
-- Scalable frontend apps with React/Next.js and TypeScript
-- Data and ML systems using scikit-learn, statsmodels, and pandas
-- End-to-end deployment on Netlify, Vercel, Hugging Face, and Supabase
+## Featured Repositories
+### 1) PaisaPro
+AI-powered investment advisory platform for Indian equity markets with quant models and LLM advisor.
 
-### Featured Projects
-
-#### 1) PaisaPro - AI Investment Advisory Platform
-- Institutional-style analytics for Indian equities (ARIMA, GARCH, Fama-French, Monte Carlo)
-- Agentic LLM advisor with tool-calling and real-time market context
-- Stack: `FastAPI` `React` `TypeScript` `Supabase` `Groq`
 - Repo: https://github.com/stephenbaraik/paisapro
 - Live: https://paisapro.netlify.app
+- Stack: `FastAPI` `React` `TypeScript` `Supabase` `Groq`
 
-#### 2) Vivah Verse - Two-sided Wedding Marketplace
-- Couples book venues/services; vendors manage listings and earnings
-- Role-based architecture with Supabase auth/RLS and Stripe-ready flow
-- Stack: `Next.js` `TypeScript` `Supabase` `Tailwind`
+### 2) ChartCraft
+Python dashboard framework with drag-and-drop builder and live SSE updates.
+
+- Repo: https://github.com/stephenbaraik/chartcraft
+- Docs: https://github.com/stephenbaraik/chartcraft/tree/main/docs
+- Stack: `Python` `ECharts` `SSE`
+
+### 3) Vivah Verse
+Two-sided wedding marketplace with role-based workflows for couples, vendors, and admins.
+
 - Repo: https://github.com/stephenbaraik/vivah-verse
 - Live: https://vivah-verse.vercel.app
+- Stack: `Next.js` `TypeScript` `Supabase` `Tailwind`
 
-#### 3) ChartCraft - Python Dashboard Framework
-- Python-first dashboarding with drag-and-drop builder and code sync
-- 18+ chart types, SSE live updates, no heavy frontend setup
-- Stack: `Python` `ECharts` `SSE`
-- Repo: https://github.com/stephenbaraik/chartcraft
+## Top 6 Technical Repos
+- https://github.com/stephenbaraik/paisapro
+- https://github.com/stephenbaraik/chartcraft
+- https://github.com/stephenbaraik/vivah-verse
+- https://github.com/stephenbaraik/Zoc-Chatbot
+- https://github.com/stephenbaraik/RL_Bitcoin_Trader
+- https://github.com/stephenbaraik/hadoop-wsl-installer
 
----
+## Tech
+`Python` `FastAPI` `React` `Next.js` `TypeScript` `PostgreSQL` `Supabase` `Docker` `scikit-learn` `statsmodels`
 
-### Tech Stack
-`Python` `FastAPI` `React` `Next.js` `TypeScript` `Supabase` `PostgreSQL`
-`scikit-learn` `statsmodels` `Pandas` `Docker` `GitHub Actions`
-
-### About Me
-- Based in Navi Mumbai, India
-- Interested in AI Engineering / Full-Stack / Backend roles
-- Open to internships, freelance, and collaborations
-
-### Connect
+## Connect
 - GitHub: https://github.com/stephenbaraik
+- Location: Navi Mumbai, India
